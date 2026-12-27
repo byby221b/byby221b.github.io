@@ -61,8 +61,7 @@
     }
     </script>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.staticfile.org/twitter-bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700' font-size='28'%3EYB%3C/text%3E%3C/svg%3E">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Google Fonts -->
@@ -72,87 +71,83 @@
 </head>
 <body>
     <div class="container">
-        <div class="row">
-            <!-- Sidebar -->
-            <div class="col-sm-12 col-md-3">
-                <div id="layout-menu">
-                    <div class="menu-category">Yong Bai</div>
-                    
+        <div class="page-layout">
+            <!-- Sidebar / Mobile Sticky Top Navigation -->
+            <nav id="layout-menu" aria-label="Primary navigation">
+                <div class="menu-category">Yong Bai</div>
+
+                <div class="menu-nav">
                     <div class="menu-item"><a href="#about-me">Biography</a></div>
                     <div class="menu-item"><a href="#Publications">Publications</a></div>
-                    <div class="menu-item"><a href="#Experience">Internship Experience</a></div>
-                    <div class="menu-item"><a href="#TA">Teaching Assistant</a></div>
-                    <div class="menu-item"><a href="#Awards">Awards &amp; Honors</a></div>
+                    <div class="menu-item"><a href="#Experience">Internship</a></div>
+                    <div class="menu-item"><a href="#TA">Teaching</a></div>
+                    <div class="menu-item"><a href="#Awards">Awards</a></div>
                     <div class="menu-item"><a href="#Projects">Open Source</a></div>
                     <div class="menu-item"><a href="#Hobbies">Hobbies</a></div>
-                    
-                    <div class="menu-item tracker-item">
-                        <a href="https://clustrmaps.com/site/1braw" title="Visit tracker" target="_blank">
-                            <img src="//www.clustrmaps.com/map_v2.png?d=UCAouh10GXoY9HhnmzxJYZe_KYrLrZkuvtzdLuyofRE&cl=ffffff" id="tracker" alt="Visit Tracker">
-                        </a>
+                </div>
+
+                <div class="menu-item tracker-item">
+                    <a href="https://clustrmaps.com/site/1braw" title="Visit tracker" target="_blank" rel="noopener noreferrer">
+                        <img src="https://www.clustrmaps.com/map_v2.png?d=UCAouh10GXoY9HhnmzxJYZe_KYrLrZkuvtzdLuyofRE&cl=ffffff" id="tracker" alt="Visit Tracker" loading="lazy">
+                    </a>
+                </div>
+            </nav>
+
+            <!-- Main Content -->
+            <main id="layout-content">
+                <!-- Title -->
+                <header id="toptitle">
+                    <h1>Yong Bai <span class="title-cn">白勇</span></h1>
+                </header>
+
+                <!-- Profile Card -->
+                <div class="profile-card">
+                    <div class="profile-left">
+                        <picture class="profile-picture">
+                            <source
+                                type="image/webp"
+                                srcset="./index_files/imgs/Profile-256.webp 256w, ./index_files/imgs/Profile-512.webp 512w"
+                                sizes="(max-width: 768px) 120px, 180px">
+                            <img src="./index_files/imgs/Profile.jpg" alt="Yong Bai" class="profile-photo" width="180" height="180">
+                        </picture>
+                        <div class="profile-social">
+                            <a href="https://scholar.google.com/citations?user=F_QRciEAAAAJ&hl=zh-CN&oi=ao" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar">
+                                <i class="fas fa-graduation-cap"></i>
+                            </a>
+                            <a href="https://github.com/byby221b" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="http://www.lamda.nju.edu.cn/baiy/" target="_blank" rel="noopener noreferrer" title="LAMDA Homepage" aria-label="LAMDA Homepage">
+                                <i class="fas fa-home"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="profile-right">
+                        <div class="info-lines">
+                            <p class="info-line">
+                                <i class="fas fa-briefcase" aria-hidden="true"></i>
+                                <span>Algorithm Engineer, Alibaba</span>
+                            </p>
+                            <p class="info-line">
+                                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                <span>Beijing, China</span>
+                            </p>
+                            <p class="info-line">
+                                <i class="fas fa-user-tie" aria-hidden="true"></i>
+                                <span>Supervisor: Prof. <a href="https://cs.nju.edu.cn/zhouzh/" target="_blank" rel="noopener noreferrer">Zhi-Hua Zhou</a></span>
+                            </p>
+                            <p class="info-line info-line-email">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <span id="email"></span>
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            
-            <!-- Main Content -->
-            <div class="col-sm-12 col-md-9">
-                <div id="layout-content">
-                    <!-- Title -->
-                    <div class="row">
-                        <div class="col-sm-12 col-md-12" id="toptitle">
-                            <h1>Yong Bai <span class="title-cn">白勇</span></h1>
-                        </div>
-                    </div>
 
-                    <!-- Profile Card -->
-                    <div class="profile-card">
-                        <div class="profile-left">
-                            <picture class="profile-picture">
-                                <source
-                                    type="image/webp"
-                                    srcset="./index_files/imgs/Profile-256.webp 256w, ./index_files/imgs/Profile-512.webp 512w"
-                                    sizes="(max-width: 768px) 124px, 180px">
-                                <img src="./index_files/imgs/Profile.jpg" alt="Yong Bai" class="profile-photo" width="180" height="180">
-                            </picture>
-                            <div class="profile-social">
-                                <a href="https://scholar.google.com/citations?user=F_QRciEAAAAJ&hl=zh-CN&oi=ao" target="_blank" rel="noopener noreferrer" title="Google Scholar">
-                                    <i class="fas fa-graduation-cap"></i>
-                                </a>
-                                <a href="https://github.com/byby221b" target="_blank" rel="noopener noreferrer" title="Github">
-                                    <i class="fab fa-github"></i>
-                                </a>
-                                <a href="http://www.lamda.nju.edu.cn/baiy/" target="_blank" rel="noopener noreferrer" title="Homepage">
-                                    <i class="fas fa-home"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="profile-right">
-                            <div class="info-lines">
-                                <p class="info-line">
-                                    <i class="fas fa-briefcase"></i>
-                                    Algorithm Engineer, 
-                                    Alibaba
-                                </p>
-                                <p class="info-line">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                    Beijing, China
-                                </p>
-                                <p class="info-line">
-                                    <i class="fas fa-user-tie"></i>
-                                    Supervisor: Prof. 
-                                    <a href="https://cs.nju.edu.cn/zhouzh/" target="_blank" rel="noopener noreferrer">Zhi-Hua Zhou</a>
-                                </p>
-                                <p class="info-line">
-                                    <i class="fas fa-envelope"></i>
-                                    <span id="email"></span>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="info-cta">
-                        Feel free to reach out by email.
-                    </div>
+                <div class="info-cta">
+                    <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                    <span>Feel free to reach out by email.</span>
+                </div>
                    <!-- Biography -->
                     <div class="section" id="about-me">
                         <h2>Biography</h2>
@@ -219,7 +214,7 @@
                                     <div class="timeline-header">
                                         <div class="timeline-org">
                                             <a href="https://www.nju.edu.cn/" target="_blank" rel="noopener noreferrer">Nanjing University</a>
-                                            <span class="timeline-dept">· <a href="https://ai.nju.edu.cn/" rel="noopener noreferrer">School of Artificial Intelligence</a></span>
+                                            <span class="timeline-dept"><span class="dept-sep">· </span><a href="https://ai.nju.edu.cn/" target="_blank" rel="noopener noreferrer">School of Artificial Intelligence</a></span>
                                         </div>
                                         <span class="timeline-date">2020 — 2023</span>
                                     </div>
@@ -239,7 +234,7 @@
                                     <div class="timeline-header">
                                         <div class="timeline-org">
                                             <a href="https://www.buaa.edu.cn/" target="_blank" rel="noopener noreferrer">Beihang University</a>
-                                            <span class="timeline-dept">· <a href="https://scse.buaa.edu.cn/" rel="noopener noreferrer">School of Computer Science and Engineering</a></span>
+                                            <span class="timeline-dept"><span class="dept-sep">· </span><a href="https://scse.buaa.edu.cn/" target="_blank" rel="noopener noreferrer">School of Computer Science and Engineering</a></span>
                                         </div>
                                         <span class="timeline-date">2016 — 2020</span>
                                     </div>
@@ -654,7 +649,7 @@
                                     </div>
                                 </div>
                                 <div class="project-desc">
-                                    A curated collection of the most influential computer science papers, including foundational works from 1936 to the present and Test-of-Time Award papers from top conferences (NeurIPS, ICML, ICLR, KDD, CVPR, ACL, etc.). Named after the Chinese classic "Guwen Guanzhi" (Ancient ProseErta).
+                                    A curated collection of the most influential computer science papers, including foundational works from 1936 to the present and Test-of-Time Award papers from top conferences (NeurIPS, ICML, ICLR, KDD, CVPR, ACL, etc.). Named after the Chinese classic "Guwen Guanzhi" (Ancient Prose).
                                 </div>
                             </li>
                             <li class="project-item">
@@ -696,9 +691,9 @@
                             <div class="hobby-card">
                                 <img src="index_files/icons/volleyball.svg" alt="Volleyball">
                                 <span>Volleyball</span>
-                            </div>                                                                          
+                            </div>
                         </div>
-                        
+
                         <!-- 有详细描述的爱好 -->
                         <ul class="hobby-detail-list">
                             <li class="hobby-detail-item">
@@ -720,8 +715,6 @@
                                 </div>
                             </li>
                         </ul>
-
-                        
                     </div>
 
                     <div class="back-to-top-wrapper">
@@ -729,13 +722,12 @@
                     </div>
 
                     <!-- Footer -->
-                    <div id="footer">
+                    <footer id="footer">
                         <div id="footer-text">
                             Last modified by Yong Bai on Aug. 14th, 2026.
                         </div>
-                    </div>
-                </div>
-            </div>
+                    </footer>
+            </main>
         </div>
     </div>
 
@@ -744,14 +736,38 @@
         // Email obfuscation
         var email1 = "onvlbattvttyr@tznvy.pbz";
         var email2 = "uryybonvlbat@163.pbz";
-        String.prototype.rot13 = function() {
-            return this.replace(/[a-zA-Z]/g, function(c) {
+        function decodeRot13(str) {
+            return str.replace(/[a-zA-Z]/g, function(c) {
                 return String.fromCharCode((c <= "Z" ? 90 : 122) >= (c = c.charCodeAt(0) + 13) ? c : c - 26);
             });
-        };
-        document.getElementById("email").innerHTML = "Email: " + email1.rot13() + " or " + email2.rot13();
+        }
+        var addr1 = decodeRot13(email1);
+        var addr2 = decodeRot13(email2);
+        document.getElementById("email").innerHTML =
+            '<a href="mailto:' + addr1 + '">' + addr1 + '</a>' +
+            '<span class="email-sep" aria-hidden="true">/</span>' +
+            '<a href="mailto:' + addr2 + '">' + addr2 + '</a>';
 
-        // Sidebar active section highlight
+        // Mobile nav horizontal scroll fade indicators
+        var menuEl = document.getElementById('layout-menu');
+        var navScrollEl = menuEl ? menuEl.querySelector('.menu-nav') : null;
+        function updateNavScrollHints() {
+            if (!menuEl || !navScrollEl) return;
+            var maxScroll = navScrollEl.scrollWidth - navScrollEl.clientWidth;
+            if (maxScroll <= 2) {
+                menuEl.classList.remove('has-scroll-left', 'has-scroll-right');
+                return;
+            }
+            menuEl.classList.toggle('has-scroll-left', navScrollEl.scrollLeft > 4);
+            menuEl.classList.toggle('has-scroll-right', navScrollEl.scrollLeft < maxScroll - 4);
+        }
+        if (navScrollEl) {
+            navScrollEl.addEventListener('scroll', updateNavScrollHints, { passive: true });
+            window.addEventListener('resize', updateNavScrollHints);
+            updateNavScrollHints();
+        }
+
+        // Sidebar / mobile nav active section highlight
         var sections = document.querySelectorAll('.section');
         var navLinks = document.querySelectorAll('#layout-menu .menu-item a[href^="#"]');
         var observer = new IntersectionObserver(function(entries) {
@@ -760,12 +776,17 @@
                     navLinks.forEach(function(link) { link.classList.remove('active'); });
                     var id = entry.target.getAttribute('id');
                     var activeLink = document.querySelector('#layout-menu a[href="#' + id + '"]');
-                    if (activeLink) activeLink.classList.add('active');
+                    if (activeLink) {
+                        activeLink.classList.add('active');
+                        if (navScrollEl && navScrollEl.scrollWidth > navScrollEl.clientWidth) {
+                            var targetLeft = activeLink.offsetLeft - (navScrollEl.clientWidth - activeLink.offsetWidth) / 2;
+                            navScrollEl.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+                        }
+                    }
                 }
             });
         }, { rootMargin: '-20% 0px -60% 0px' });
         sections.forEach(function(section) { observer.observe(section); });
     </script>
-    
 </body>
 </html>
