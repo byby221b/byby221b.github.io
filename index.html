@@ -79,11 +79,27 @@
                 <div class="menu-nav">
                     <div class="menu-item"><a href="#about-me">Biography</a></div>
                     <div class="menu-item"><a href="#Publications">Publications</a></div>
-                    <div class="menu-item"><a href="#Experience">Internship</a></div>
-                    <div class="menu-item"><a href="#TA">Teaching</a></div>
-                    <div class="menu-item"><a href="#Awards">Awards</a></div>
                     <div class="menu-item"><a href="#Projects">Projects</a></div>
+                    <div class="menu-item"><a href="#Experience">Internship</a></div>
+                    <div class="menu-item"><a href="#Awards">Awards</a></div>
+                    <div class="menu-item"><a href="#TA">Teaching</a></div>
                     <div class="menu-item"><a href="#Hobbies">Hobbies</a></div>
+                </div>
+
+                <div class="sidebar-featured">
+                    <div class="sidebar-featured-title">Featured</div>
+                    <a href="https://byby221b.github.io/Awesome-CTR-Scaling/index.html" target="_blank" rel="noopener noreferrer" class="featured-link">
+                        <i class="fas fa-chart-line" aria-hidden="true"></i>
+                        <span>CTR Scaling Library</span>
+                    </a>
+                    <a href="https://github.com/byby221b/Paper-Guanzhi" target="_blank" rel="noopener noreferrer" class="featured-link">
+                        <i class="fas fa-book-open" aria-hidden="true"></i>
+                        <span>Paper-Guanzhi</span>
+                    </a>
+                    <a href="https://byby221b.github.io/LingSuanMeng-site/index.html" target="_blank" rel="noopener noreferrer" class="featured-link">
+                        <i class="fas fa-feather-alt" aria-hidden="true"></i>
+                        <span>灵算梦 · Novel</span>
+                    </a>
                 </div>
             </nav>
 
@@ -139,7 +155,18 @@
                 </div>
                    <!-- Biography -->
                     <div class="section" id="about-me">
-                        <h2>Biography</h2>
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-about-me">
+                                    <span class="section-title-text">Biography</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">4 milestones</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-about-me">
 
                         <!-- Research Interests 单独提出 -->
                         <div class="research-interests">
@@ -234,15 +261,39 @@
                                 </div>
                             </div>
                         </div>
+                        </div>
                     </div>
 
 
                     <!-- Publications -->
-                    <div class="section" id="Publications">
-                        <h2>Publications</h2>
+                    <div class="section" id="Publications" data-active-filter="published">
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-Publications">
+                                    <span class="section-title-text">Publications</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">10 papers</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-Publications">
+
+                        <div class="pub-tabs" role="tablist" aria-label="Publication categories">
+                            <button type="button" class="pub-tab active" role="tab" aria-selected="true" data-pub-filter="published">
+                                Published <span class="pub-tab-count">7</span>
+                            </button>
+                            <button type="button" class="pub-tab" role="tab" aria-selected="false" data-pub-filter="preprints">
+                                Preprints <span class="pub-tab-count">3</span>
+                            </button>
+                            <button type="button" class="pub-tab" role="tab" aria-selected="false" data-pub-filter="all">
+                                All <span class="pub-tab-count">10</span>
+                            </button>
+                        </div>
 
                         <!-- 已发表论文区域 -->
-                        <div class="pub-category">
+                        <div class="pub-category" data-pub-group="published">
                             <div class="pub-category-title">
                                 <i class="fas fa-award"></i> Published Papers
                             </div>
@@ -399,12 +450,11 @@
                                 </div>
                             </li>
                             </ul>
+                            <p class="footnote">* denotes equal contribution.</p>
                         </div>
 
-                        <p class="footnote">* denotes equal contribution.</p>
-
                         <!-- Preprint 区域 -->
-                        <div class="pub-category">
+                        <div class="pub-category" data-pub-group="preprints">
                             <div class="pub-category-title">
                                 <i class="fas fa-flask"></i> Preprints
                             </div>
@@ -461,11 +511,93 @@
                             </li>
                             </ul>
                         </div>
+                        </div>
                     </div>
 
+                    <!-- Projects -->
+                    <div class="section" id="Projects">
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-Projects">
+                                    <span class="section-title-text">Projects</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">3 projects</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-Projects">
+                        <ul class="project-list">
+                            <li class="project-item">
+                                <div class="project-header">
+                                    <div class="project-name">
+                                        <i class="fas fa-book-open"></i>
+                                        Paper-Guanzhi
+                                    </div>
+                                    <div class="project-links">
+                                        <a href="https://github.com/byby221b/Paper-Guanzhi" target="_blank" rel="noopener noreferrer" class="btn-link btn-code">
+                                            <i class="fab fa-github"></i> GitHub
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project-desc">
+                                    A curated collection of the most influential computer science papers, including foundational works from 1936 to the present and Test-of-Time Award papers from top conferences (NeurIPS, ICML, ICLR, KDD, CVPR, ACL, etc.). Named after the Chinese classic "Guwen Guanzhi" (Ancient Prose).
+                                </div>
+                            </li>
+                            <li class="project-item">
+                                <div class="project-header">
+                                    <div class="project-name">
+                                        <i class="fas fa-chart-line"></i>
+                                        Awesome-CTR-Scaling
+                                    </div>
+                                    <div class="project-links">
+                                        <a href="https://byby221b.github.io/Awesome-CTR-Scaling/index.html" target="_blank" rel="noopener noreferrer" class="btn-link btn-site">
+                                            <i class="fas fa-globe"></i> Research Library
+                                        </a>
+                                        <a href="https://github.com/byby221b/Awesome-CTR-Scaling" target="_blank" rel="noopener noreferrer" class="btn-link btn-code">
+                                            <i class="fab fa-github"></i> GitHub
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project-desc">
+                                    A curated paper list on scaling up CTR prediction and ranking models for industrial recommendation systems, covering scalable architectures, efficiency, sparse scaling, generative pre-training, and foundation models.
+                                </div>
+                            </li>
+                            <li class="project-item">
+                                <div class="project-header">
+                                    <div class="project-name">
+                                        <i class="fas fa-feather-alt"></i>
+                                        LingSuanMeng <span class="project-name-cn">灵算梦</span>
+                                    </div>
+                                    <div class="project-links">
+                                        <a href="https://byby221b.github.io/LingSuanMeng-site/index.html" target="_blank" rel="noopener noreferrer" class="btn-link btn-site">
+                                            <i class="fas fa-book-reader"></i> Read Online
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="project-desc">
+                                    A 60-chapter classical Chinese chapter-style novel inspired by <i>Dream of the Red Chamber</i>, weaving the rise and fall of aristocratic houses with the century-long evolution of artificial intelligence (1950–2026+), complete with ink-wash illustrations and technical annotations.
+                                </div>
+                            </li>
+                        </ul>
+                        </div>
+                    </div>
 
+                    <!-- Internship Experience -->
                     <div class="section" id="Experience">
-                        <h2>Internship Experience</h2>
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-Experience">
+                                    <span class="section-title-text">Internship Experience</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">4 internships</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-Experience">
                         <ul class="exp-list">
                             <li class="exp-item">
                                 <div class="exp-header">
@@ -526,55 +658,23 @@
                                 </div>
                             </li>
                         </ul>
+                        </div>
                     </div>
 
-                    <!-- Teaching Assistant -->
-                    <div class="section" id="TA">
-                        <h2>Teaching Assistant</h2>
-                        <ul class="ta-list">
-                            <li class="ta-item">
-                                <div class="ta-info">
-                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
-                                    <div class="ta-text">
-                                        <span class="ta-course">Introduction to Robotics</span>
-                                    </div>
-                                </div>
-                                <span class="ta-date">Spring 2021</span>
-                            </li>
-                            <li class="ta-item">
-                                <div class="ta-info">
-                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
-                                    <div class="ta-text">
-                                        <span class="ta-course">Software Engineering</span>
-                                    </div>
-                                </div>
-                                <span class="ta-date">Spring 2020</span>
-                            </li>
-                            <li class="ta-item">
-                                <div class="ta-info">
-                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
-                                    <div class="ta-text">
-                                        <span class="ta-course">Computer Organization</span>
-                                        <span class="ta-note"><span class="dept-sep">· </span>Member of <a href="http://scse.buaa.edu.cn/bkspy/bkspy/S_T_A_Rjftdbps_.htm" target="_blank" rel="noopener noreferrer">S.T.A.R</a> team</span>
-                                    </div>
-                                </div>
-                                <span class="ta-date">Fall 2018</span>
-                            </li>
-                            <li class="ta-item">
-                                <div class="ta-info">
-                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
-                                    <div class="ta-text">
-                                        <span class="ta-course">Basic Knowledge of University Computer</span>
-                                    </div>
-                                </div>
-                                <span class="ta-date">Spring 2018</span>
-                            </li>
-                        </ul>
-                    </div>
-
-
+                    <!-- Awards & Honors -->
                     <div class="section" id="Awards">
-                        <h2>Awards &amp; Honors</h2>
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-Awards">
+                                    <span class="section-title-text">Awards &amp; Honors</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">4 honors</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-Awards">
 
                         <!-- 重要奖项 -->
                         <div class="award-group">
@@ -633,69 +733,79 @@
                                 </li>
                             </ul>
                         </div>
+                        </div>
                     </div>
 
-                    <!-- Projects -->
-                    <div class="section" id="Projects">
-                        <h2>Projects</h2>
-                        <ul class="project-list">
-                            <li class="project-item">
-                                <div class="project-header">
-                                    <div class="project-name">
-                                        <i class="fas fa-book-open"></i>
-                                        Paper-Guanzhi
-                                    </div>
-                                    <div class="project-links">
-                                        <a href="https://github.com/byby221b/Paper-Guanzhi" target="_blank" rel="noopener noreferrer" class="btn-link btn-code">
-                                            <i class="fab fa-github"></i> GitHub
-                                        </a>
+                    <!-- Teaching Assistant -->
+                    <div class="section" id="TA">
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-TA">
+                                    <span class="section-title-text">Teaching Assistant</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">4 courses</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-TA">
+                        <ul class="ta-list">
+                            <li class="ta-item">
+                                <div class="ta-info">
+                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                                    <div class="ta-text">
+                                        <span class="ta-course">Introduction to Robotics</span>
                                     </div>
                                 </div>
-                                <div class="project-desc">
-                                    A curated collection of the most influential computer science papers, including foundational works from 1936 to the present and Test-of-Time Award papers from top conferences (NeurIPS, ICML, ICLR, KDD, CVPR, ACL, etc.). Named after the Chinese classic "Guwen Guanzhi" (Ancient Prose).
-                                </div>
+                                <span class="ta-date">Spring 2021</span>
                             </li>
-                            <li class="project-item">
-                                <div class="project-header">
-                                    <div class="project-name">
-                                        <i class="fas fa-chart-line"></i>
-                                        Awesome-CTR-Scaling
-                                    </div>
-                                    <div class="project-links">
-                                        <a href="https://byby221b.github.io/Awesome-CTR-Scaling/index.html" target="_blank" rel="noopener noreferrer" class="btn-link btn-site">
-                                            <i class="fas fa-globe"></i> Research Library
-                                        </a>
-                                        <a href="https://github.com/byby221b/Awesome-CTR-Scaling" target="_blank" rel="noopener noreferrer" class="btn-link btn-code">
-                                            <i class="fab fa-github"></i> GitHub
-                                        </a>
+                            <li class="ta-item">
+                                <div class="ta-info">
+                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                                    <div class="ta-text">
+                                        <span class="ta-course">Software Engineering</span>
                                     </div>
                                 </div>
-                                <div class="project-desc">
-                                    A curated paper list on scaling up CTR prediction and ranking models for industrial recommendation systems, covering scalable architectures, efficiency, sparse scaling, generative pre-training, and foundation models.
-                                </div>
+                                <span class="ta-date">Spring 2020</span>
                             </li>
-                            <li class="project-item">
-                                <div class="project-header">
-                                    <div class="project-name">
-                                        <i class="fas fa-feather-alt"></i>
-                                        LingSuanMeng <span class="project-name-cn">灵算梦</span>
-                                    </div>
-                                    <div class="project-links">
-                                        <a href="https://byby221b.github.io/LingSuanMeng-site/index.html" target="_blank" rel="noopener noreferrer" class="btn-link btn-site">
-                                            <i class="fas fa-book-reader"></i> Read Online
-                                        </a>
+                            <li class="ta-item">
+                                <div class="ta-info">
+                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                                    <div class="ta-text">
+                                        <span class="ta-course">Computer Organization</span>
+                                        <span class="ta-note"><span class="dept-sep">· </span>Member of <a href="http://scse.buaa.edu.cn/bkspy/bkspy/S_T_A_Rjftdbps_.htm" target="_blank" rel="noopener noreferrer">S.T.A.R</a> team</span>
                                     </div>
                                 </div>
-                                <div class="project-desc">
-                                    A 60-chapter classical Chinese chapter-style novel inspired by <i>Dream of the Red Chamber</i>, weaving the rise and fall of aristocratic houses with the century-long evolution of artificial intelligence (1950–2026+), complete with ink-wash illustrations and technical annotations.
+                                <span class="ta-date">Fall 2018</span>
+                            </li>
+                            <li class="ta-item">
+                                <div class="ta-info">
+                                    <i class="fas fa-chalkboard-teacher" aria-hidden="true"></i>
+                                    <div class="ta-text">
+                                        <span class="ta-course">Basic Knowledge of University Computer</span>
+                                    </div>
                                 </div>
+                                <span class="ta-date">Spring 2018</span>
                             </li>
                         </ul>
+                        </div>
                     </div>
 
                     <!-- Hobbies -->
                     <div class="section" id="Hobbies">
-                        <h2>Hobbies</h2>
+                        <div class="section-header">
+                            <h2>
+                                <button type="button" class="section-toggle" aria-expanded="true" aria-controls="body-Hobbies">
+                                    <span class="section-title-text">Hobbies</span>
+                                    <span class="section-toggle-meta">
+                                        <span class="section-count">6 items</span>
+                                        <i class="fas fa-chevron-down section-chevron" aria-hidden="true"></i>
+                                    </span>
+                                </button>
+                            </h2>
+                        </div>
+                        <div class="section-body" id="body-Hobbies">
                         <!-- 纯列举的爱好：网格卡片 -->
                         <div class="hobby-grid">
                             <div class="hobby-card">
@@ -738,6 +848,7 @@
                                 </div>
                             </li>
                         </ul>
+                        </div>
                     </div>
 
                     <div class="back-to-top-wrapper">
@@ -771,6 +882,54 @@
             '<span class="email-sep" aria-hidden="true">/</span>' +
             '<a href="mailto:' + addr2 + '">' + addr2 + '</a>';
 
+        // Publications category tabs
+        var pubSection = document.getElementById('Publications');
+        var pubTabs = document.querySelectorAll('.pub-tab');
+        pubTabs.forEach(function(tab) {
+            tab.addEventListener('click', function() {
+                var filter = tab.getAttribute('data-pub-filter');
+                if (pubSection) pubSection.setAttribute('data-active-filter', filter);
+                pubTabs.forEach(function(btn) {
+                    var isSelected = btn === tab;
+                    btn.classList.toggle('active', isSelected);
+                    btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+                });
+            });
+        });
+
+        // Collapsible sections
+        function setSectionExpanded(section, expanded) {
+            if (!section) return;
+            var toggleBtn = section.querySelector('.section-toggle');
+            section.classList.toggle('is-collapsed', !expanded);
+            if (toggleBtn) toggleBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        }
+
+        document.querySelectorAll('.section').forEach(function(section) {
+            var toggleBtn = section.querySelector('.section-toggle');
+            if (!toggleBtn) return;
+            if (section.getAttribute('data-collapsed') === 'true') {
+                setSectionExpanded(section, false);
+            }
+            toggleBtn.addEventListener('click', function() {
+                var isCollapsed = section.classList.contains('is-collapsed');
+                setSectionExpanded(section, isCollapsed);
+            });
+        });
+
+        // Auto-expand target section when jumping via nav or URL hash
+        function expandByHash(hash) {
+            if (!hash || hash.length < 2) return;
+            var target = document.getElementById(hash.slice(1));
+            if (target && target.classList.contains('section') && target.classList.contains('is-collapsed')) {
+                setSectionExpanded(target, true);
+            }
+        }
+        expandByHash(window.location.hash);
+        window.addEventListener('hashchange', function() {
+            expandByHash(window.location.hash);
+        });
+
         // Mobile nav horizontal scroll fade indicators
         var menuEl = document.getElementById('layout-menu');
         var navScrollEl = menuEl ? menuEl.querySelector('.menu-nav') : null;
@@ -790,9 +949,14 @@
             updateNavScrollHints();
         }
 
-        // Sidebar / mobile nav active section highlight
+        // Sidebar / mobile nav active section highlight + auto-expand on click
         var sections = document.querySelectorAll('.section');
         var navLinks = document.querySelectorAll('#layout-menu .menu-item a[href^="#"]');
+        navLinks.forEach(function(link) {
+            link.addEventListener('click', function() {
+                expandByHash(link.getAttribute('href'));
+            });
+        });
         var observer = new IntersectionObserver(function(entries) {
             entries.forEach(function(entry) {
                 if (entry.isIntersecting) {
