@@ -17,6 +17,7 @@ Yong Bai is an Algorithm Engineer at Alibaba, focused on large-scale computation
 
 ## Selected Publications
 
+- Can Large Language Models Identify Meaningful Touchpoints in Conversion Attribution? (CIKM 2026) https://arxiv.org/abs/2608.28649
 - MAC: A Conversion Rate Prediction Benchmark Featuring Labels Under Multiple Attribution Mechanisms (KDD 2026)
 - EST: Towards Efficient Scaling Laws in Click-Through Rate Prediction via Unified Modeling (KDD 2026)
 - Handling New Class in Online Label Shift (ICDM 2023)
@@ -24,10 +25,11 @@ Yong Bai is an Algorithm Engineer at Alibaba, focused on large-scale computation
 - Adapting to Online Label Shift with Provable Guarantees (NeurIPS 2022)
 - Fake Generated Painting Detection via Frequency Analysis (ICIP 2020)
 
-## Open Source Projects
+## Projects
 
 - Paper-Guanzhi: A curated collection of the most influential CS papers, including foundational works and Test-of-Time Award papers from top conferences. https://github.com/byby221b/Paper-Guanzhi
-- Awesome-CTR-Scaling: A curated paper list on scaling up CTR prediction and ranking models for industrial recommendation systems. https://github.com/byby221b/Awesome-CTR-Scaling
+- Awesome-CTR-Scaling: A curated paper list on scaling up CTR prediction and ranking models for industrial recommendation systems. Research Library: https://byby221b.github.io/Awesome-CTR-Scaling/index.html | GitHub: https://github.com/byby221b/Awesome-CTR-Scaling
+- LingSuanMeng (灵算梦): A 60-chapter classical Chinese chapter-style novel inspired by Dream of the Red Chamber, weaving the rise and fall of aristocratic houses with the century-long evolution of artificial intelligence (1950–2026+). https://byby221b.github.io/LingSuanMeng-site/index.html
 
 ## Links
 

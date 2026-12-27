@@ -996,8 +996,22 @@ a.btn-link[target="_blank"]::after {
     font-size: 15px;
 }
 
+.project-name-cn {
+    font-family: 'Noto Serif SC', 'Kaiti', serif;
+    font-weight: 600;
+    font-size: 0.92em;
+    color: var(--text-secondary);
+}
+
 .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     flex-shrink: 0;
+}
+
+.btn-site i {
+    color: var(--primary-color);
 }
 
 .project-desc {
