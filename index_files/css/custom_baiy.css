@@ -816,12 +816,6 @@ a.btn-link[target="_blank"]::after {
     flex-shrink: 0;
 }
 
-.venue-badge.venue-top {
-    background: #eef2ff;
-    border-color: #c7d2fe;
-    color: #3730a3;
-}
-
 .venue-badge.venue-preprint {
     background: var(--amber-soft);
     border-color: var(--amber-border);
