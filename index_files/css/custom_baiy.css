@@ -66,7 +66,6 @@ a[target="_blank"]::after {
 }
 
 .profile-social a[target="_blank"]::after,
-.tracker-item a[target="_blank"]::after,
 a.btn-link[target="_blank"]::after {
     content: none;
 }
@@ -136,24 +135,6 @@ a.btn-link[target="_blank"]::after {
     background: var(--primary-soft);
     color: var(--primary-color);
     font-weight: 600;
-}
-
-.tracker-item {
-    margin-top: 18px;
-    padding-top: 14px;
-    border-top: 1px solid var(--border-color);
-}
-
-.tracker-item a {
-    display: block;
-    padding: 0;
-}
-
-#tracker {
-    display: block;
-    width: 100%;
-    border-radius: 8px;
-    border: 1px solid var(--border-color);
 }
 
 /* ========================================
@@ -1300,8 +1281,7 @@ a.btn-link[target="_blank"]::after {
         opacity: 1;
     }
 
-    #layout-menu .menu-category,
-    #layout-menu .tracker-item {
+    #layout-menu .menu-category {
         display: none;
     }
 
